@@ -1,6 +1,3 @@
-# CO550 ASP.NET Web Applications
-### Logbook 2 by Jason Huggins
-
 ## Task 1 Razor Pages Movies (8 marks)
 
 _Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:_
