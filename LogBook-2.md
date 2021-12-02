@@ -92,11 +92,14 @@ _- Code First_<br>
 
 _(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)_
 
-Database-First: This is where the Entity Framework that has been built into visual studio can create automatically a data model that relates to the database using classes and properties. All of the information is stored in an .edmx file.<br>
-Model First: This is where you create a model using Visual Studios graphical designer tool, like the Database First the model and its relationship will be stored in an .edxm file.  
+Database-First: This is where the Entity Framework that has been built into visual studio can create automatically a data model that relates to the database using classes and properties. All of the information is stored in a .edmx file.<br>
+
+Model First: This is where you create a model using Visual Studios graphical designer tool, like the Database First the model and its relationship will be stored in a .edxm file.  
+
+Code First: This is where we can code our own classes and properties that will correspond to the tables and columns if we don't have a database. Alongside this, you can use Migrations to help automate the process of deployment of the database. If you have a database already the Entity Framework can create the classes and properties in code. 
 
 ## Question 7 (2 marks): 
 
 _Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?_
 
-[INSERT ANSWER HERE]
+We used Code First for the first task as we created the classes and properties in C# from scratch and then used the Entity Framework with scaffolding to auto-generate the database using our code. We did this because it will help us to keep our database and code in sync with the use of data migrations.
