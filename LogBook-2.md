@@ -13,8 +13,10 @@ _4. Added your 3 favourite movies_<br>
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Github Link](https://github.com/BNU-550/asp-mvc-movies-Tyronne282)
+
+![](https://github.com/BNU-550/asp-mvc-movies-Tyronne282/blob/master/MVC-Razor-Movies/Screenshots/Model%20ScreenShot.png)
+![](https://github.com/BNU-550/asp-mvc-movies-Tyronne282/blob/master/MVC-Razor-Movies/Screenshots/List%20of%20movies%20ScreenShot.png)
 
  
 ## Task 2 MVC Movies (8 marks)
@@ -31,8 +33,9 @@ _4. Added your three favourite movies_<br>
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Github Link](https://github.com/BNU-550/asp-razor-movies-Tyronne282/tree/master)
+![](https://github.com/BNU-550/asp-razor-movies-Tyronne282/blob/master/ASP_Razor_Movies/Screenshots/Model%20ScreenShot.png)
+![](https://github.com/BNU-550/asp-razor-movies-Tyronne282/blob/master/ASP_Razor_Movies/Screenshots/List%20of%20movies%20screenshot.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -50,8 +53,9 @@ _Use test data where the first five student names are people you know._
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Github Link](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/tree/master)
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/List%20of%20students.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -69,8 +73,9 @@ _Use test data where the first five student names are people you know._
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Github Link](https://github.com/BNU-550/asp-mvc-contoso-Tyronne282/tree/master)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Tyronne282/blob/master/ASP-MVC-Contoso/Screenshots/List%20of%20studetns.png)
 
 ## Question 5 (1 mark)
 
@@ -87,7 +92,8 @@ _- Code First_<br>
 
 _(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)_
 
-[INSERT ANSWER HERE]
+Database-First: This is where the Entity Framework that has been built into visual studio can create automatically a data model that relates to the database using classes and properties. All of the information is stored in an .edmx file.<br>
+Model First: This is where you create a model using Visual Studios graphical designer tool, like the Database First the model and its relationship will be stored in an .edxm file.  
 
 ## Question 7 (2 marks): 
 
