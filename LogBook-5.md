@@ -40,3 +40,11 @@ Remove the EnsureCreated() option and show that the app still runs successfully
 ![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%201.PNG)
 
 **Complex Data Model:**
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Data%20Annotations.PNG)
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Seed%20database%20with%20new%20Data.png)
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Seed%20database%20with%20new%20data%202.png)
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Database%20Drop.png)
