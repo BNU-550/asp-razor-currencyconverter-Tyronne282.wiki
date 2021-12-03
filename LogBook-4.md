@@ -31,12 +31,12 @@ Minification is where you make the code as small as possible while maintaining t
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-Bootstrap is a framework that provides developers with a set of tools to help improve the UI for the program and the functionality of the front end applications such as making buttons, changing the colour of buttons and making tables dark or striped. Bootstrap grid systems is based on 12 coloums which in turn makes it flexible for   
+Bootstrap is a framework that provides developers with a set of tools to help improve the UI for the program and the functionality of the front end applications such as making buttons, changing the colour of buttons and making tables dark or striped. Bootstrap grid systems are based on 12 columns which in turn makes it flexible for a range of screens.  
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+Building your own signup and login system from scratch in ASP.net in visual studio would be a disadvantage as you are able to get it all done automatically through the Entity Framework which is provided by Microsoft. 
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -51,8 +51,21 @@ int? means that it will display the parameter data type which is a nullable data
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
+
 c) Can you use C# code in your Views? (yes/no – and then explain)
+
 d) Explain the MVVM design pattern used by Razor Pages
 
-[INSERT ANSWERS HERE]
+a) **Models:** This forms the classes storing any application data usually in the database and it deals with any C# business logic at the same time.
+
+**Views:** They are responsible for displaying the application UI while using HTML.
+
+**Controllers:** They form the classes that handle any requests that come from the web browser. 
+
+b) Business logic should reside in models 
+
+c) You are able to use C# in Views, however, you will need to put the views at the top of the page with an @ and then that section should be highlighted.
+
+d) MVVM stands for Model-View-ViewModel. This is similar to MVC as the Models and Views do the same job however the MVVM replaces the controller with a ViewModel to give better functionality and organisation for the front end UI 
