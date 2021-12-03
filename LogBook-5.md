@@ -22,6 +22,7 @@ Complex data model:
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+[Github Link](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/tree/master)
 
 **Migrations:**
 Database Dropped
@@ -38,6 +39,8 @@ Remove the EnsureCreated() option and show that the app still runs successfully
 
 ![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/EnsureCreated().PNG)
 ![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%201.PNG)
+
+[Github Link ](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/tree/master)
 
 **Complex Data Model:**
 **Data Annotations**
