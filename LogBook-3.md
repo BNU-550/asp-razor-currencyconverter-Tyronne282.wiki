@@ -15,7 +15,12 @@ Reference: https://www.dotnettricks.com/learn/mvc/understanding-aspnet-mvc-scaff
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+([Github Link](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/tree/master/ASP_RazorContoso)) 
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/List%20of%20students.png)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Create.PNG)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Edit%20Student.PNG)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Delete.PNG)
 
 ## Task 3 (4 marks) Overposting
 
@@ -32,4 +37,9 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Github Link](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/tree/master/ASP_RazorContoso)
+
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%201.PNG)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%202.PNG)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%203.PNG)
+![](https://github.com/BNU-550/asp-razor-contoso-Tyronne282/blob/master/ASP_RazorContoso/Screenshots/Sorting%204.PNG)
