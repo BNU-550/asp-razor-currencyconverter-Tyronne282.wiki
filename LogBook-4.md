@@ -32,7 +32,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+int? means that it will display the parameter data type which is a nullable data type, meaning that the value for the id can be null
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
