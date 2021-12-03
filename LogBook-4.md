@@ -8,16 +8,30 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+1. Git is a distributed control system or VCS and is a really good tool for tracking changes in your code, collaborating and sharing with people. Git can track the changes made to a project so if you need to revert back to an older version because of mistakes you are able to do that, when working in groups Git is able to merge any changes into one final source. 
 
-## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
+2. **Commit:** This puts any changes you made to the code to the repository on the local machine. 
+   **Push:** Pushing is where you send the changes you made to the code to a remote repository in this case Github.
+   **Pull:** Pull is the opposite to Push where you are able to get any changes to the code from the repository.
 
-[INSERT ANSWER HERE]
+3. Cloning is where you take a copy of a remote repository and save it on a local machine
+
+4. Branching is where you are able to isolate the code and work on any new features without affecting the rest of the project, if it works and everything is in order you can merge the branches to make one final project.
+
+5. A pull request is where you notify the others in the team about the changes you have made and can request any feedback from the team, and like with branching when a pull request is ready to go you can merge the pull request with the main branch to make one project.
+
+6. Issues is where you are able to keep track of any known bugs, improvements or general feedback in order to keep everything organised and easy to read. 
+
+Reference: https://github.com/BNU-550/git-fundamentals-Tyronne282 [Accesed: 20 November 2021]    
+
+## Question 2 (2 marks) – Explain what code “minification” is and why it is useful.
+
+Minification is where you make the code as small as possible while maintaining the same functionality. This is useful because this leads the code to be a more efficient program and the code is easier to read when other people work on the same code. 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is a framework that provides developers with a set of tools to help improve the UI for the program and the functionality of the front end applications such as making buttons, changing the colour of buttons and making tables dark or striped. Bootstrap grid systems is based on 12 coloums which in turn makes it flexible for   
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
